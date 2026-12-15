@@ -1,0 +1,50 @@
+[
+  {
+    "id": "spring",
+    "title": "The Spring Bench Experiment",
+    "sections": [
+      {
+        "id": "measurements",
+        "title": "Measuring a spring",
+        "text": "At a classroom bench, a spring stretches by 2 cm under a force of 1 N and by 4 cm under 2 N. Within the range tested, the force is proportional to the extension. Using F = kx and converting 2 cm to 0.02 m gives k = 50 N/m."
+      },
+      {
+        "id": "limits",
+        "title": "Where the model stops",
+        "text": "The class should only predict extensions within the measured range. If the spring stays longer after the load is removed, it has deformed permanently and the proportional model should not be used for that load."
+      }
+    ]
+  },
+  {
+    "id": "tiles",
+    "title": "The Growing Tile Pattern",
+    "sections": [
+      {
+        "id": "counting",
+        "title": "Finding the common difference",
+        "text": "Three floor designs use 7, 11, and 15 tiles. Each design adds 4 tiles to the previous design, making this an arithmetic sequence. The nth design uses 7 + 4(n - 1) tiles, so design 6 uses 27 tiles."
+      },
+      {
+        "id": "checking",
+        "title": "Checking the first design",
+        "text": "To check a tile formula, substitute n = 1 and confirm that it gives 7. The multiplier applies to n - 1 because design 1 has zero additions, design 2 has one addition, and so on."
+      }
+    ]
+  },
+  {
+    "id": "dilution",
+    "title": "The Colored Water Model",
+    "sections": [
+      {
+        "id": "worked-example",
+        "title": "Diluting colored water",
+        "text": "A student adds 60 mL of water to 40 mL of a 5% dye solution. In this simplified model the volumes add and the amount of dye stays constant. The starting dye equivalent is 2 mL. In the final 100 mL mixture, that is 2% by volume."
+      },
+      {
+        "id": "conservation",
+        "title": "What stays constant",
+        "text": "Adding water increases the total volume and lowers the concentration. The amount of dye is unchanged as long as none of the solution spills or is removed."
+      }
+    ]
+  }
+]
